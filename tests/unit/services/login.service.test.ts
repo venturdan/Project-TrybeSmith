@@ -1,7 +1,7 @@
 import { expect } from 'chai';
 import sinon from 'sinon';
 
-describe('LoginService', function () {
+describe('authenticateUser', function () {
   beforeEach(function () { sinon.restore(); });
 
 });
